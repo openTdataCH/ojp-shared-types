@@ -45,9 +45,7 @@ components:
           xml:
             name: GuidanceAdvice
         turnAction:
-          # TODO - make it enum
-          # https://vdvde.github.io/OJP/develop/documentation-tables/ojp.html#type_ojp__TurnActionEnumeration
-          type: string
+          $ref: '../../ojp-shared.yml#/components/schemas/TurnActionEnum'
           xml:
             name: TurnAction
         roadName:
