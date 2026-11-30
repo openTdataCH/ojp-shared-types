@@ -55,6 +55,18 @@ export interface paths {
                                                 };
                                             };
                                             depArrTime?: string;
+                                            individualTransportOption: {
+                                                itModeAndModeOfOperation: {
+                                                    /** @enum {string} */
+                                                    personalMode: "foot" | "bicycle" | "car" | "motorcycle" | "truck" | "scooter" | "other";
+                                                    personalModeOfOperation: ("self" | "own" | "otherOwned" | "privateLift" | "lease")[];
+                                                };
+                                                maxDistance?: number;
+                                                maxDuration?: string;
+                                                minDistance?: number;
+                                                minDuration?: string;
+                                                speed?: number;
+                                            }[];
                                         };
                                         params?: {
                                             includeAllRestrictedLines?: boolean;
@@ -101,20 +113,6 @@ export interface components {
             /** @enum {string} */
             useRealtimeData?: "full" | "explanatory" | "none";
         };
-        PlaceContext: {
-            placeRef: {
-                stopPointRef?: string;
-                stopPlaceRef?: string;
-                geoPosition?: {
-                    longitude: number;
-                    latitude: number;
-                };
-                name: {
-                    text: string;
-                };
-            };
-            depArrTime?: string;
-        };
         OJPStopEventRequest: {
             requestTimestamp: string;
             location: {
@@ -130,6 +128,18 @@ export interface components {
                     };
                 };
                 depArrTime?: string;
+                individualTransportOption: {
+                    itModeAndModeOfOperation: {
+                        /** @enum {string} */
+                        personalMode: "foot" | "bicycle" | "car" | "motorcycle" | "truck" | "scooter" | "other";
+                        personalModeOfOperation: ("self" | "own" | "otherOwned" | "privateLift" | "lease")[];
+                    };
+                    maxDistance?: number;
+                    maxDuration?: string;
+                    minDistance?: number;
+                    minDuration?: string;
+                    speed?: number;
+                }[];
             };
             params?: {
                 includeAllRestrictedLines?: boolean;
@@ -165,6 +175,18 @@ export interface components {
                                 };
                             };
                             depArrTime?: string;
+                            individualTransportOption: {
+                                itModeAndModeOfOperation: {
+                                    /** @enum {string} */
+                                    personalMode: "foot" | "bicycle" | "car" | "motorcycle" | "truck" | "scooter" | "other";
+                                    personalModeOfOperation: ("self" | "own" | "otherOwned" | "privateLift" | "lease")[];
+                                };
+                                maxDistance?: number;
+                                maxDuration?: string;
+                                minDistance?: number;
+                                minDuration?: string;
+                                speed?: number;
+                            }[];
                         };
                         params?: {
                             includeAllRestrictedLines?: boolean;
