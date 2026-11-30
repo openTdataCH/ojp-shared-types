@@ -49,6 +49,7 @@ export type FareClassEnum = sharedComponents["schemas"]["FareClassEnum"];
 export type OccupancyLevelEnum = sharedComponents["schemas"]["OccupancyLevelEnum"];
 export type RailSubmodeEnum = sharedComponents["schemas"]["RailSubmodeEnum"];
 export type OptimisationMethodEnum = sharedComponents["schemas"]["OptimisationMethodEnum"];
+export type TurnActionEnum = sharedComponents["schemas"]["TurnActionEnum"];
 
 export type OJPv1_RailSubmodeEnum = ojpV1_SharedComponents["schemas"]["RailSubmodeEnum"];
 

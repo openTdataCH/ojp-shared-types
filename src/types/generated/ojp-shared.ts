@@ -31,6 +31,8 @@ export interface components {
         RailSubmodeEnum: "international" | "highSpeedRail" | "interregionalRail" | "railShuttle" | "local" | "vehicleTunnelTransportRailService";
         /** @enum {string} */
         OptimisationMethodEnum: "fastest" | "minChanges" | "leastWalking" | "leastCost" | "leastDistance" | "earliestArrival" | "latestDeparture" | "earliestArrivalAndLatestDeparture" | "minNonLevelEntrances" | "minStairs" | "bestForVisualImpairment" | "bestForAuditoryImpairment" | "environmentalSafety" | "extraSafe" | "extraReliable" | "scenic" | "quietTravel";
+        /** @enum {string} */
+        TurnActionEnum: "straight_on" | "half_right" | "right" | "sharp_right" | "uturn" | "sharp_left" | "left" | "half_left" | "up" | "down" | "unknown_turn_action";
         InternationalText: {
             text: string;
         };

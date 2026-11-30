@@ -80,9 +80,7 @@ components:
           xml:
             name: GuidanceAdvice
         turnAction:
-          # https://vdvde.github.io/OJP/develop/documentation-tables/ojp.html#type_ojp__TurnActionEnumeration
-          type: string
-          enum: [straight_on, half_right, right, sharp_right, uturn, sharp_left, left, half_left, up, down, unknown_turn_action]
+          $ref: './ojp-shared.yml#/components/schemas/TurnActionEnum'
           xml:
             name: TurnAction
         roadName:
