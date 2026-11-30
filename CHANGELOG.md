@@ -1,6 +1,6 @@
 # CHANGELOG
 
-## 0.1.15 - 30.11.2026
+## 0.1.16 - 30.11.2026
 - Updates SharedTypes - [PR #58](https://github.com/openTdataCH/ojp-shared-types/pull/58)
   - use shared PlaceContext for SER
   - adds enum to TurnAction
