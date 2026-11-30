@@ -98,6 +98,13 @@ components:
       type: string
       enum: [fastest, minChanges, leastWalking, leastCost, leastDistance, earliestArrival, latestDeparture, earliestArrivalAndLatestDeparture, minNonLevelEntrances, minStairs, bestForVisualImpairment, bestForAuditoryImpairment, environmentalSafety, extraSafe, extraReliable, scenic, quietTravel]
 
+    # https://vdvde.github.io/OJP/develop/documentation-tables/ojp.html#type_ojp__TurnActionEnumeration
+    TurnActionEnum:
+      type: string
+      enum: [straight_on, half_right, right, sharp_right, uturn, sharp_left, left, half_left, up, down, unknown_turn_action]
+      xml:
+        name: TurnAction
+
     InternationalText:
       type: object
       xml:
