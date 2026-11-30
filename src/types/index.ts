@@ -128,7 +128,6 @@ export type LocationInformationRequestResponseOJP = locationInformationResponseC
 export type LocationInformationDeliverySchema = locationInformationResponseComponents['schemas']['OJPLocationInformationDelivery'];
 
 export type StopEventRequestSchema = stopEventRequestComponents['schemas']['OJPStopEventRequest'];
-export type SER_RequestLocationSchema = stopEventRequestComponents['schemas']['PlaceContext'];
 export type SER_RequestParamsSchema = stopEventRequestComponents['schemas']['StopEventParam'];
 export type SER_RequestOJP = stopEventRequestComponents['schemas']['OJP'];
 
