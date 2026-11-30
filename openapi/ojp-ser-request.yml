@@ -57,23 +57,6 @@ components:
           xml:
             name: UseRealtimeData
 
-    # https://vdvde.github.io/OJP/develop/documentation-tables/ojp.html#type_ojp__PlaceContextStructure
-    PlaceContext:
-      type: object
-      xml:
-        name: OJPStopEventRequest
-      required:
-        - placeRef
-      properties:
-        placeRef:
-          $ref: './ojp-shared.yml#/components/schemas/PlaceRef'
-          xml:
-            name: PlaceRef
-        depArrTime:
-          type: string
-          xml:
-            name: DepArrTime
-
     # https://vdvde.github.io/OJP/develop/documentation-tables/ojp.html#type_ojp__OJPLocationInformationRequestStructure
     OJPStopEventRequest:
       type: object
@@ -90,7 +73,7 @@ components:
             namespace: "http://www.siri.org.uk/siri"
             prefix: siri
         location:
-          $ref: '#/components/schemas/PlaceContext'
+          $ref: './ojp-shared.yml#/components/schemas/PlaceContext'
           xml:
             name: Location
         params:

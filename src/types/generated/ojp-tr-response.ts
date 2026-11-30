@@ -490,7 +490,8 @@ export interface paths {
                                                                     text: string;
                                                                 };
                                                                 guidanceAdvice?: string;
-                                                                turnAction?: string;
+                                                                /** @enum {string} */
+                                                                turnAction?: "straight_on" | "half_right" | "right" | "sharp_right" | "uturn" | "sharp_left" | "left" | "half_left" | "up" | "down" | "unknown_turn_action";
                                                                 roadName?: {
                                                                     text: string;
                                                                 };
@@ -625,7 +626,8 @@ export interface paths {
                                                                     text: string;
                                                                 };
                                                                 guidanceAdvice?: string;
-                                                                turnAction?: string;
+                                                                /** @enum {string} */
+                                                                turnAction?: "straight_on" | "half_right" | "right" | "sharp_right" | "uturn" | "sharp_left" | "left" | "half_left" | "up" | "down" | "unknown_turn_action";
                                                                 roadName?: {
                                                                     text: string;
                                                                 };
@@ -811,7 +813,8 @@ export interface components {
                 text: string;
             };
             guidanceAdvice?: string;
-            turnAction?: string;
+            /** @enum {string} */
+            turnAction?: "straight_on" | "half_right" | "right" | "sharp_right" | "uturn" | "sharp_left" | "left" | "half_left" | "up" | "down" | "unknown_turn_action";
             roadName?: {
                 text: string;
             };
@@ -855,7 +858,8 @@ export interface components {
                     text: string;
                 };
                 guidanceAdvice?: string;
-                turnAction?: string;
+                /** @enum {string} */
+                turnAction?: "straight_on" | "half_right" | "right" | "sharp_right" | "uturn" | "sharp_left" | "left" | "half_left" | "up" | "down" | "unknown_turn_action";
                 roadName?: {
                     text: string;
                 };
@@ -1135,7 +1139,8 @@ export interface components {
                         text: string;
                     };
                     guidanceAdvice?: string;
-                    turnAction?: string;
+                    /** @enum {string} */
+                    turnAction?: "straight_on" | "half_right" | "right" | "sharp_right" | "uturn" | "sharp_left" | "left" | "half_left" | "up" | "down" | "unknown_turn_action";
                     roadName?: {
                         text: string;
                     };
@@ -1270,7 +1275,8 @@ export interface components {
                         text: string;
                     };
                     guidanceAdvice?: string;
-                    turnAction?: string;
+                    /** @enum {string} */
+                    turnAction?: "straight_on" | "half_right" | "right" | "sharp_right" | "uturn" | "sharp_left" | "left" | "half_left" | "up" | "down" | "unknown_turn_action";
                     roadName?: {
                         text: string;
                     };
@@ -1554,7 +1560,8 @@ export interface components {
                             text: string;
                         };
                         guidanceAdvice?: string;
-                        turnAction?: string;
+                        /** @enum {string} */
+                        turnAction?: "straight_on" | "half_right" | "right" | "sharp_right" | "uturn" | "sharp_left" | "left" | "half_left" | "up" | "down" | "unknown_turn_action";
                         roadName?: {
                             text: string;
                         };
@@ -1689,7 +1696,8 @@ export interface components {
                             text: string;
                         };
                         guidanceAdvice?: string;
-                        turnAction?: string;
+                        /** @enum {string} */
+                        turnAction?: "straight_on" | "half_right" | "right" | "sharp_right" | "uturn" | "sharp_left" | "left" | "half_left" | "up" | "down" | "unknown_turn_action";
                         roadName?: {
                             text: string;
                         };
@@ -1986,7 +1994,8 @@ export interface components {
                                 text: string;
                             };
                             guidanceAdvice?: string;
-                            turnAction?: string;
+                            /** @enum {string} */
+                            turnAction?: "straight_on" | "half_right" | "right" | "sharp_right" | "uturn" | "sharp_left" | "left" | "half_left" | "up" | "down" | "unknown_turn_action";
                             roadName?: {
                                 text: string;
                             };
@@ -2121,7 +2130,8 @@ export interface components {
                                 text: string;
                             };
                             guidanceAdvice?: string;
-                            turnAction?: string;
+                            /** @enum {string} */
+                            turnAction?: "straight_on" | "half_right" | "right" | "sharp_right" | "uturn" | "sharp_left" | "left" | "half_left" | "up" | "down" | "unknown_turn_action";
                             roadName?: {
                                 text: string;
                             };
@@ -2426,7 +2436,8 @@ export interface components {
                                     text: string;
                                 };
                                 guidanceAdvice?: string;
-                                turnAction?: string;
+                                /** @enum {string} */
+                                turnAction?: "straight_on" | "half_right" | "right" | "sharp_right" | "uturn" | "sharp_left" | "left" | "half_left" | "up" | "down" | "unknown_turn_action";
                                 roadName?: {
                                     text: string;
                                 };
@@ -2561,7 +2572,8 @@ export interface components {
                                     text: string;
                                 };
                                 guidanceAdvice?: string;
-                                turnAction?: string;
+                                /** @enum {string} */
+                                turnAction?: "straight_on" | "half_right" | "right" | "sharp_right" | "uturn" | "sharp_left" | "left" | "half_left" | "up" | "down" | "unknown_turn_action";
                                 roadName?: {
                                     text: string;
                                 };
@@ -3032,7 +3044,8 @@ export interface components {
                                         text: string;
                                     };
                                     guidanceAdvice?: string;
-                                    turnAction?: string;
+                                    /** @enum {string} */
+                                    turnAction?: "straight_on" | "half_right" | "right" | "sharp_right" | "uturn" | "sharp_left" | "left" | "half_left" | "up" | "down" | "unknown_turn_action";
                                     roadName?: {
                                         text: string;
                                     };
@@ -3167,7 +3180,8 @@ export interface components {
                                         text: string;
                                     };
                                     guidanceAdvice?: string;
-                                    turnAction?: string;
+                                    /** @enum {string} */
+                                    turnAction?: "straight_on" | "half_right" | "right" | "sharp_right" | "uturn" | "sharp_left" | "left" | "half_left" | "up" | "down" | "unknown_turn_action";
                                     roadName?: {
                                         text: string;
                                     };
@@ -3644,7 +3658,8 @@ export interface components {
                                                     text: string;
                                                 };
                                                 guidanceAdvice?: string;
-                                                turnAction?: string;
+                                                /** @enum {string} */
+                                                turnAction?: "straight_on" | "half_right" | "right" | "sharp_right" | "uturn" | "sharp_left" | "left" | "half_left" | "up" | "down" | "unknown_turn_action";
                                                 roadName?: {
                                                     text: string;
                                                 };
@@ -3779,7 +3794,8 @@ export interface components {
                                                     text: string;
                                                 };
                                                 guidanceAdvice?: string;
-                                                turnAction?: string;
+                                                /** @enum {string} */
+                                                turnAction?: "straight_on" | "half_right" | "right" | "sharp_right" | "uturn" | "sharp_left" | "left" | "half_left" | "up" | "down" | "unknown_turn_action";
                                                 roadName?: {
                                                     text: string;
                                                 };
