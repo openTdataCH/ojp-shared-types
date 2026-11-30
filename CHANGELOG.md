@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## 0.1.15 - 30.11.2026
+- Updates SharedTypes - [PR #58](https://github.com/openTdataCH/ojp-shared-types/pull/58)
+  - use shared PlaceContext for SER
+  - adds enum to TurnAction
+
 ## 0.1.14 - 12.11.2026
 - adds external LinkProjection - [PR #56](https://github.com/openTdataCH/ojp-shared-types/pull/56)
   - adds `Extension.UseExternalCoordinates` to TIR, TRR params
