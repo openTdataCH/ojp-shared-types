@@ -89,15 +89,10 @@ export interface paths {
                                                         topographicPlaceRef?: string;
                                                     };
                                                     address?: {
-                                                        publicCode: string;
-                                                        name: {
+                                                        addressCode: string;
+                                                        addressName: {
                                                             text: string;
                                                         };
-                                                        postCode?: string;
-                                                        topographicPlaceName?: string;
-                                                        topographicPlaceRef?: string;
-                                                        street?: string;
-                                                        houseNumber?: string;
                                                     };
                                                     locationName: {
                                                         text: string;
@@ -829,15 +824,10 @@ export interface components {
                             topographicPlaceRef?: string;
                         };
                         address?: {
-                            publicCode: string;
-                            name: {
+                            addressCode: string;
+                            addressName: {
                                 text: string;
                             };
-                            postCode?: string;
-                            topographicPlaceName?: string;
-                            topographicPlaceRef?: string;
-                            street?: string;
-                            houseNumber?: string;
                         };
                         locationName: {
                             text: string;
@@ -1167,15 +1157,10 @@ export interface components {
                                         topographicPlaceRef?: string;
                                     };
                                     address?: {
-                                        publicCode: string;
-                                        name: {
+                                        addressCode: string;
+                                        addressName: {
                                             text: string;
                                         };
-                                        postCode?: string;
-                                        topographicPlaceName?: string;
-                                        topographicPlaceRef?: string;
-                                        street?: string;
-                                        houseNumber?: string;
                                     };
                                     locationName: {
                                         text: string;
