@@ -67,8 +67,10 @@ export type StopPointSchema = sharedComponents['schemas']['StopPoint']
 export type StopPlaceSchema = sharedComponents['schemas']['StopPlace']
 export type TopographicPlaceSchema = sharedComponents['schemas']['TopographicPlace']
 export type PointOfInterestSchema = sharedComponents['schemas']['PointOfInterest']
-export type AddressSchema = sharedComponents['schemas']['Address']
 export type GeoRestrictionsSchema = sharedComponents['schemas']['GeoRestrictionsStructure'];
+
+export type AddressSchema = sharedComponents['schemas']['Address'];
+export type OJPv1_AddressSchema = ojpV1_SharedComponents['schemas']['Address'];
 
 export type ModeStructureSchema = sharedComponents['schemas']['ModeStructure'];
 export type ProductCategorySchema = sharedComponents['schemas']['ProductCategory'];
