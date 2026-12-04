@@ -623,6 +623,24 @@ components:
 
     # DatedJourney
 
+    # Adapted from https://vdvde.github.io/OJP/develop/documentation-tables/ojp.html#type_ojp__AddressStructure
+    Address:
+      type: object
+      xml:
+        name: Address
+      required:
+        - addressCode
+        - addressName
+      properties:
+        addressCode:
+          type: string
+          xml:
+            name: AddressCode
+        addressName:
+          $ref: '../../ojp-shared.yml#/components/schemas/InternationalText'
+          xml:
+            name: AddressName
+
     # Variation of Place
     # https://vdvde.github.io/OJP/develop/documentation-tables/ojp.html#type_ojp__PlaceStructure
     Location:
@@ -652,7 +670,7 @@ components:
           xml:
             name: PointOfInterest
         address:
-          $ref: '../../ojp-shared.yml#/components/schemas/Address'
+          $ref: '#/components/schemas/Address'
           xml:
             name: Address
         locationName:

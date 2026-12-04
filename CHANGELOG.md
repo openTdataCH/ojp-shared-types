@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## 0.1.17 - 04.12.2026
+- Updates LIR - [PR #60](https://github.com/openTdataCH/ojp-shared-types/pull/60)
+  - adds OJPv1 LIR address schema
+
 ## 0.1.16 - 30.11.2026
 - Updates SharedTypes - [PR #58](https://github.com/openTdataCH/ojp-shared-types/pull/58), [PR #59](https://github.com/openTdataCH/ojp-shared-types/pull/59)
   - use shared PlaceContext for SER
